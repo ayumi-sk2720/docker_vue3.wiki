@@ -15,3 +15,7 @@ Console.WriteLine("Hello World!");
 
 変数名は`tokaiTechno`です。
 
+
+--- 
+追加の文章です
+
